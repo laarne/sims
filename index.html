@@ -1,0 +1,78 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+<div>
+<label for="fullName">Full Name</label>
+<input id="fullName" name="fullName" type="text" required />
+</div>
+
+
+<div>
+<label for="gender">Gender</label>
+<select id="gender" name="gender" required>
+<option value="">Select...</option>
+<option>Male</option>
+<option>Female</option>
+<option>Other</option>
+</select>
+</div>
+
+
+<div>
+<label for="gmail">Gmail</label>
+<input id="gmail" name="gmail" type="email" placeholder="someone@gmail.com" required />
+</div>
+
+
+<div>
+<label for="program">Program</label>
+<input id="program" name="program" type="text" required />
+</div>
+
+
+<div>
+<label for="yearLevel">Year Level</label>
+<input id="yearLevel" name="yearLevel" type="number" min="1" max="8" required />
+</div>
+
+
+<div class="full">
+<label for="university">University</label>
+<input id="university" name="university" type="text" required />
+</div>
+
+
+<div class="full actions">
+<button id="saveBtn" type="submit">Add student</button>
+<button id="resetBtn" type="button" class="secondary">Reset form</button>
+<div style="margin-left:auto" class="muted">Total students: <span id="total">0</span></div>
+</div>
+</form>
+
+
+<div id="listArea">
+<table id="studentsTable" aria-label="students table">
+<thead>
+<tr>
+<th>Student ID</th>
+<th>Full Name</th>
+<th>Gender</th>
+<th>Gmail</th>
+<th>Program</th>
+<th>Year</th>
+<th>University</th>
+<th>Actions</th>
+</tr>
+</thead>
+<tbody id="studentsTbody"></tbody>
+</table>
+</div>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
